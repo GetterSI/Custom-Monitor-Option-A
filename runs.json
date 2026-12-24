@@ -1,187 +1,5 @@
 [
   {
-    "changed": 8,
-    "changes": [
-      {
-        "description": "- Afvalfonds verpakkingen",
-        "note": "added: Administratie en aangifte: Opgaaf 2026 controleren en aanpassen | Banned | Conformiteit; removed: Lees meer | Ook onze website maakt gebruik van cookies. Bijvoorbeeld functionele cookies die de website goed laten werken. Deze cookies zijn automatisch ingesteld en anonie | Stuur een e-mail",
-        "row": 1,
-        "url": "https://www.afvalfondsverpakkingen.nl/en/node/450",
-        "vp_id": 2913449
-      },
-      {
-        "description": "Product Definitions, Fees & Clarification Protocols  EPRA | ARPE | Electronic Products Recycling Association | Association pour le recyclage des produits lectroniques",
-        "note": "removed: . | . | 2025",
-        "row": 5,
-        "url": "https://epra.ca/what-is-a-steward/product-definitions-fees-clarification-protocols",
-        "vp_id": 2913466
-      },
-      {
-        "description": "Retela.cz » Current clients",
-        "note": "added: New price list from 1 January 2027 | Price list valid from 1 July 2025 to 31 December 2026 you can find; removed: New price list valid from 1 July 2025 | Price list for 2024 you can find",
-        "row": 62,
-        "url": "https://www.retela.cz/en/importers-producers/",
-        "vp_id": 4758267
-      },
-      {
-        "description": "EUDR Info - Due Diligence Information System (European Commission)",
-        "note": "added: .; removed: , but note that it is currently being updated to reflect the amended provisions of the EUDR.",
-        "row": 78,
-        "url": "https://green-business.ec.europa.eu/deforestation-regulation-implementation/deforestation-due-diligence-registry_en#training-testing-and-user-manuals",
-        "vp_id": 5692226
-      },
-      {
-        "description": "Proposition 65 - OEHHA",
-        "note": "added: Mon, 09/21/2026 - 12:00pm | Proposition 65: Vinyl Acetate Pre-Regulatory Workshop | Proposition 65: Vinyl Acetate Pre-Regulatory Workshop; removed: At the request of the Personal Care Products Council, OEHHA hereby extends the public comment period. The Office of Environmental Health Hazard Assessment is pr | by the dermal route and 1-bromopropane in Title 27, California Code of Regulations",
-        "row": 103,
-        "url": "https://oehha.ca.gov/proposition-65",
-        "vp_id": 6174560
-      },
-      {
-        "description": "PFAS Central",
-        "note": "added: 11 Sep 2026 | Rev. Environ. Sci. Biotechnol. | 12 Sep 2026 | Environ. Sci. Technol. Lett. | 14 Sep 2026 | Environ. Health Perspect.; removed: 10 Sep 2026 | J. Hazard. Mater. | 10 Sep 2026 | WRAL News | 11 Sep 2026 | Maryland Matters",
-        "row": 132,
-        "url": "https://pfascentral.org/",
-        "vp_id": 6475025
-      },
-      {
-        "description": "Stichting OPEN",
-        "note": "added: Accountantsprotocol 2026 | Annual Report 2025 | Deelnemerslijst stimuleringsregeling per mei 2026; removed: ABBO Stichting OPEN met disclaimer ENG | Alignment with Your Own CSR Strategy | Arranging in other EU member states or as a foreign producer",
-        "row": 185,
-        "url": "https://www.stichting-open.org/en/producers-importers/",
-        "vp_id": 7820135
-      },
-      {
-        "description": "MMA – Ministerio del Medio Ambiente",
-        "note": "added: 21 septiembre, 2026 | La Agenda Nacional de Economía Circular se estructura en tres pilares y contempla nuevas reglas, infraestructura y datos para avanzar […] | Ministra Toledo inicia participación en la 81° Asamblea General de Naciones Unidas; removed: 9 septiembre, 2026 | El documento, de acceso gratuito y adaptado al currículum nacional desde educación Parvularia hasta Enseñanza Media, ",
-        "row": 194,
-        "url": "https://mma.gob.cl/",
-        "vp_id": 7959669
-      }
-    ],
-    "checked": 213,
-    "date": "2026-09-23",
-    "dead": 10,
-    "dead_links": [
-      {
-        "description": "Gertearten",
-        "note": "404-Fehler | stiftung elektro-altgeräte register",
-        "row": 11,
-        "url": "https://www.stiftung-ear.de/de/themen/elektrog/herstellerbevollmaechtigte/kategorien/geraetearten",
-        "vp_id": 2913486
-      },
-      {
-        "description": "Fees  ERP Portugal - EN",
-        "note": "404 - Page not found - ERP Global",
-        "row": 13,
-        "url": "https://erp-recycling.org/en-pt/fees/",
-        "vp_id": 2913504
-      },
-      {
-        "description": "Environmental contribution",
-        "note": "Page Not Found - Conai",
-        "row": 14,
-        "url": "http://www.conai.org/en/businesses/environmental-contribution/",
-        "vp_id": 2913511
-      },
-      {
-        "description": "BlyBatteriRetur | taganden",
-        "note": "Sidan hittades inte - Batteriretur",
-        "row": 35,
-        "url": "https://blybatteriretur.se/producent/ataganden/",
-        "vp_id": 3033758
-      },
-      {
-        "description": "Extended Producer Responsibility - EPR - Polyco",
-        "note": "Sorry, the page you are looking for does not exist.",
-        "row": 55,
-        "url": "https://www.polyco.co.za/extended-producer-responsibility/",
-        "vp_id": 4324364
-      },
-      {
-        "description": "Extended Producer Responsibility Fees - Fibre Circle",
-        "note": "The requested URL was not found on this server.",
-        "row": 56,
-        "url": "https://fibrecircle.co.za/epr-fees/",
-        "vp_id": 4431158
-      },
-      {
-        "description": "Deforestation FAQs",
-        "note": "The file or folder does not exists.",
-        "row": 65,
-        "url": "https://circabc.europa.eu/ui/group/34861680-e799-4d7c-bbad-da83c45da458/library/e126f816-844b-41a9-89ef-cb2a33b6aa56/details",
-        "vp_id": 4965563
-      },
-      {
-        "description": "EUDR Info - API details for Noud (EU Circabc)",
-        "note": "The file or folder does not exists.",
-        "row": 161,
-        "url": "https://circabc.europa.eu/ui/group/34861680-e799-4d7c-bbad-da83c45da458/library/6d251428-9ddc-44df-9e2b-2540fd82f8eb/details",
-        "vp_id": 6910501
-      },
-      {
-        "description": "Exemptions list - validity and rolling plan",
-        "note": "Page not found | Environment",
-        "row": 172,
-        "url": "https://environment.ec.europa.eu/document/f4bd701f-7c2c-4d52-9a03-dc91866e6c61_en",
-        "vp_id": 7383164
-      },
-      {
-        "description": "EUDR Info - FAQs (EU Circabc)",
-        "note": "The file or folder does not exists.",
-        "row": 187,
-        "url": "https://circabc.europa.eu/ui/group/34861680-e799-4d7c-bbad-da83c45da458/library/e126f816-844b-41a9-89ef-cb2a33b6aa56/details",
-        "vp_id": 7885990
-      }
-    ],
-    "finished_at": "2026-09-23T08:43:38.248591Z",
-    "gaps": 2,
-    "gaps_list": [
-      {
-        "description": "-",
-        "error": "<urlopen error timed out> | playwright: playwright: Page.goto: Timeout 35000ms exceeded.\nCall log:\nnavigating to \"https://www.ecommunity-erp.co.il/%d7%99%d7%a6%d7%a8%d7%a0%d7%99%d7%9d-%d7%95%d7%99%d7%91%d7%95%d7%90%d7%a0%d7%99%d7%9d/%d7%98%d7%91%d7%9c% | flaresolverr: flaresolverr unreachable: timed out",
-        "row": 42,
-        "url": "https://www.ecommunity-erp.co.il/%d7%99%d7%a6%d7%a8%d7%a0%d7%99%d7%9d-%d7%95%d7%99%d7%91%d7%95%d7%90%d7%a0%d7%99%d7%9d/%d7%98%d7%91%d7%9c%d7%aa-%d7%93%d7%9e%d7%99-%d7%98%d7%99%d7%a4%d7%95%d7%9c/",
-        "vp_id": 3164928
-      },
-      {
-        "description": "VerpackG - Germany Packaging Regulation",
-        "error": "<urlopen error timed out> | playwright: playwright: Page.goto: Timeout 35000ms exceeded.\nCall log:\nnavigating to \"https://www.gesetze-im-internet.de/verpackg/BJNR223410017.html\", waiting until \"domcontentloaded\"\n | flaresolverr: flaresolverr unreachable: timed out",
-        "row": 193,
-        "url": "https://www.gesetze-im-internet.de/verpackg/BJNR223410017.html",
-        "vp_id": 7941194
-      }
-    ],
-    "issue_error": null,
-    "issue_number": 35,
-    "low_confidence": [
-      {
-        "description": "Product Definitions, Fees & Clarification Protocols  EPRA | ARPE | Electronic Products Recycling Association | Association pour le recyclage des produits lectroniques",
-        "note": "0 characters captured",
-        "row": 5,
-        "url": "https://epra.ca/what-is-a-steward/product-definitions-fees-clarification-protocols",
-        "vp_id": 2913466
-      },
-      {
-        "description": "Electronics Recycling Program - Alberta Recycling Management Authority",
-        "note": "70 characters captured",
-        "row": 125,
-        "url": "https://www.albertarecycling.ca/stewardship-recycling/electronics/",
-        "vp_id": 6416453
-      },
-      {
-        "description": "ECHA CHEM main page",
-        "note": "173 characters captured",
-        "row": 195,
-        "url": "https://chem.echa.europa.eu/",
-        "vp_id": 7993611
-      }
-    ],
-    "new_baseline": 0,
-    "started_at": "2026-09-23T08:07:24.938105Z",
-    "unchanged": 197
-  },
-  {
     "changed": 3,
     "changes": [
       {
@@ -17847,5 +17665,243 @@
     "new_baseline": 0,
     "started_at": "2026-12-23T15:26:50.341145Z",
     "unchanged": 164
+  },
+  {
+    "changed": 6,
+    "changes": [
+      {
+        "description": "Circular Materials EPR Compliance Scheme News",
+        "note": "added: Circular Materials is aware of the government's finalized amendments to the Resource Recovery and Circular Economy Act, 2016 and Blue Box Regulation. We are rev | 1 new image(s) by content; 1 image(s) no longer present",
+        "row": 124,
+        "url": "https://www.circularmaterials.ca/news/",
+        "vp_id": 6415805
+      },
+      {
+        "description": "PFAS Central",
+        "note": "added: 14 Dec 2026 | Environ Sci Technol | 15 Dec 2026 | 15 Dec 2026 | CUNY School of Public Health; removed: 10 Dec 2026 | Iowa Public Radio | 10 Dec 2026 | Toxics | 11 Dec 2026",
+        "row": 132,
+        "url": "https://pfascentral.org/",
+        "vp_id": 6475025
+      },
+      {
+        "description": "EU Digital Product Passports - The DPP Registry Information Page",
+        "note": "added: . | from 23 December until 4 January | Please note that certain services linked from or embedded into this website may be temporarily unavailable",
+        "row": 210,
+        "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/dpp-registry_en",
+        "vp_id": 9040814
+      },
+      {
+        "description": "EU Digital Product Passports - Iron and Steel Information Page",
+        "note": "added: . | from 23 December until 4 January | Please note that certain services linked from or embedded into this website may be temporarily unavailable",
+        "row": 211,
+        "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/iron-steel_en",
+        "vp_id": 9040833
+      },
+      {
+        "description": "EU Digital Product Passports - Batteries Information Page",
+        "note": "added: . | from 23 December until 4 January | Please note that certain services linked from or embedded into this website may be temporarily unavailable",
+        "row": 212,
+        "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en",
+        "vp_id": 9040838
+      },
+      {
+        "description": "EU Digital Product Passports - Textile Apparel Information Page",
+        "note": "added: . | from 23 December until 4 January | Please note that certain services linked from or embedded into this website may be temporarily unavailable",
+        "row": 213,
+        "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
+        "vp_id": 9040846
+      }
+    ],
+    "checked": 213,
+    "date": "2026-12-24",
+    "dead": 14,
+    "dead_links": [
+      {
+        "description": "- Afvalfonds verpakkingen",
+        "note": "Page not found | Verpact",
+        "row": 1,
+        "url": "https://www.afvalfondsverpakkingen.nl/en/node/450",
+        "vp_id": 2913449
+      },
+      {
+        "description": "Gertearten",
+        "note": "404-Fehler | stiftung elektro-altgeräte register",
+        "row": 11,
+        "url": "https://www.stiftung-ear.de/de/themen/elektrog/herstellerbevollmaechtigte/kategorien/geraetearten",
+        "vp_id": 2913486
+      },
+      {
+        "description": "Fees  ERP Portugal - EN",
+        "note": "404 - Page not found - ERP Global",
+        "row": 13,
+        "url": "https://erp-recycling.org/en-pt/fees/",
+        "vp_id": 2913504
+      },
+      {
+        "description": "Environmental contribution",
+        "note": "Page Not Found - Conai",
+        "row": 14,
+        "url": "http://www.conai.org/en/businesses/environmental-contribution/",
+        "vp_id": 2913511
+      },
+      {
+        "description": "Batteries - Environment - European Commission",
+        "note": "Page not found",
+        "row": 31,
+        "url": "https://ec.europa.eu/environment/waste/batteries/legislation.htm",
+        "vp_id": 2913590
+      },
+      {
+        "description": "BlyBatteriRetur | taganden",
+        "note": "Sidan hittades inte - Batteriretur",
+        "row": 35,
+        "url": "https://blybatteriretur.se/producent/ataganden/",
+        "vp_id": 3033758
+      },
+      {
+        "description": "Critical raw materials | Internal Market, Industry, Entrepreneurship and SMEs",
+        "note": "Page not found",
+        "row": 37,
+        "url": "https://ec.europa.eu/growth/sectors/raw-materials/specific-interest/critical_en",
+        "vp_id": 3082893
+      },
+      {
+        "description": "Extended Producer Responsibility - EPR - Polyco",
+        "note": "Sorry, the page you are looking for does not exist.",
+        "row": 55,
+        "url": "https://www.polyco.co.za/extended-producer-responsibility/",
+        "vp_id": 4324364
+      },
+      {
+        "description": "Extended Producer Responsibility Fees - Fibre Circle",
+        "note": "Page Not Found | Fibre Circle",
+        "row": 56,
+        "url": "https://fibrecircle.co.za/epr-fees/",
+        "vp_id": 4431158
+      },
+      {
+        "description": "Prices | Vana DK",
+        "note": "404 - page not found | VANA",
+        "row": 67,
+        "url": "https://www.vana.dk/en/producer-responsibility/prices/",
+        "vp_id": 5097250
+      },
+      {
+        "description": "CPCB | Central Pollution Control Board",
+        "note": "Page Not Found / पृष्ठ नहीं मिला",
+        "row": 133,
+        "url": "https://cpcb.nic.in/latest-cpcb.php",
+        "vp_id": 6495233
+      },
+      {
+        "description": "India RoHS - CPCB e-waste rules",
+        "note": "Page Not Found / पृष्ठ नहीं मिला",
+        "row": 147,
+        "url": "https://cpcb.nic.in/rules-6/",
+        "vp_id": 6525036
+      },
+      {
+        "description": "Exemptions list - validity and rolling plan",
+        "note": "Page not found | Environment",
+        "row": 172,
+        "url": "https://environment.ec.europa.eu/document/f4bd701f-7c2c-4d52-9a03-dc91866e6c61_en",
+        "vp_id": 7383164
+      },
+      {
+        "description": "El-Kretsen",
+        "note": "Page not found – El-Kretsen",
+        "row": 186,
+        "url": "https://www.el-kretsen.se/product-list-and-fees?lang=en",
+        "vp_id": 7820182
+      }
+    ],
+    "finished_at": "2026-12-24T16:12:43.278395Z",
+    "gaps": 8,
+    "gaps_list": [
+      {
+        "description": "-",
+        "error": "<urlopen error timed out> | playwright: playwright: Page.goto: Timeout 35000ms exceeded.\nCall log:\nnavigating to \"https://www.ecommunity-erp.co.il/%d7%99%d7%a6%d7%a8%d7%a0%d7%99%d7%9d-%d7%95%d7%99%d7%91%d7%95%d7%90%d7%a0%d7%99%d7%9d/%d7%98%d7%91%d7%9c% | flaresolverr: flaresolverr unreachable: timed out",
+        "row": 42,
+        "url": "https://www.ecommunity-erp.co.il/%d7%99%d7%a6%d7%a8%d7%a0%d7%99%d7%9d-%d7%95%d7%99%d7%91%d7%95%d7%90%d7%a0%d7%99%d7%9d/%d7%98%d7%91%d7%9c%d7%aa-%d7%93%d7%9e%d7%99-%d7%98%d7%99%d7%a4%d7%95%d7%9c/",
+        "vp_id": 3164928
+      },
+      {
+        "description": "Décret n° 2022-748 du 29 avril 2022 relatif à l'information du consommateur sur les qualités et caractéristiques environnementales des produits générateurs de déchets - Légifrance",
+        "error": "HTTP Error 403: Forbidden | playwright: blocked by bot-challenge interstitial (e.g. Cloudflare) — page returned 200 but body is a verification page, not real content | flaresolverr: flaresolverr unreachable: HTTP Error 500: Internal Server Error",
+        "row": 52,
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000045726094",
+        "vp_id": 3763091
+      },
+      {
+        "description": "FAOLEX Database | Food and Agriculture Organization of the United Nations",
+        "error": "HTTP Error 403: Forbidden | playwright: blocked by bot-challenge interstitial (e.g. Cloudflare) — page returned 200 but body is a verification page, not real content | flaresolverr: flaresolverr unreachable: HTTP Error 500: Internal Server Error",
+        "row": 57,
+        "url": "https://www.fao.org/faolex/en",
+        "vp_id": 4493282
+      },
+      {
+        "description": "Environment Law No. 2872. | FAOLEX",
+        "error": "HTTP Error 403: Forbidden | playwright: blocked by bot-challenge interstitial (e.g. Cloudflare) — page returned 200 but body is a verification page, not real content | flaresolverr: flaresolverr unreachable: HTTP Error 500: Internal Server Error",
+        "row": 76,
+        "url": "https://www.fao.org/faolex/results/details/en/c/LEX-FAOC007700/",
+        "vp_id": 5608865
+      },
+      {
+        "description": "Regeringskansliets rättsdatabaser",
+        "error": "<urlopen error timed out> | playwright: playwright: Page.goto: Timeout 35000ms exceeded.\nCall log:\nnavigating to \"https://rkrattsbaser.gov.se/sfst?bet=2008:834\", waiting until \"domcontentloaded\"\n | flaresolverr: flaresolverr unreachable: timed out",
+        "row": 84,
+        "url": "https://rkrattsbaser.gov.se/sfst?bet=2008:834",
+        "vp_id": 5720101
+      },
+      {
+        "description": "South Africa EPR Regulation",
+        "error": "HTTP Error 403: Forbidden | playwright: blocked by bot-challenge interstitial (e.g. Cloudflare) — page returned 200 but body is a verification page, not real content | flaresolverr: flaresolverr unreachable: HTTP Error 500: Internal Server Error",
+        "row": 131,
+        "url": "https://lawlibrary.org.za/akn/za/act/gn/2020/1184/eng@2024-11-06",
+        "vp_id": 6456975
+      },
+      {
+        "description": "VIII-787 Lithuania Law on Waste Management",
+        "error": "HTTP Error 403: Forbidden | playwright: blocked by bot-challenge interstitial (e.g. Cloudflare) — page returned 200 but body is a verification page, not real content | flaresolverr: flaresolverr unreachable: HTTP Error 500: Internal Server Error",
+        "row": 176,
+        "url": "https://e-seimas.lrs.lt/portal/legalActEditions/lt/TAD/TAIS.59267",
+        "vp_id": 7550943
+      },
+      {
+        "description": "VerpackG - Germany Packaging Regulation",
+        "error": "<urlopen error timed out> | playwright: playwright: Page.goto: Timeout 35000ms exceeded.\nCall log:\nnavigating to \"https://www.gesetze-im-internet.de/verpackg/BJNR223410017.html\", waiting until \"domcontentloaded\"\n | flaresolverr: flaresolverr unreachable: timed out",
+        "row": 193,
+        "url": "https://www.gesetze-im-internet.de/verpackg/BJNR223410017.html",
+        "vp_id": 7941194
+      }
+    ],
+    "issue_error": null,
+    "issue_number": 117,
+    "low_confidence": [
+      {
+        "description": "Recycle Yukon Electronics",
+        "note": "67 characters captured",
+        "row": 20,
+        "url": "http://recycleyukonelectronics.ca/",
+        "vp_id": 2913544
+      },
+      {
+        "description": "Ecologic",
+        "note": "315 characters captured",
+        "row": 51,
+        "url": "https://www.ecologic-france.com/professionnels/eco-contribution-deee-dea-2018-19.html",
+        "vp_id": 3705456
+      },
+      {
+        "description": "CESI China RoHS News",
+        "note": "133 characters captured",
+        "row": 118,
+        "url": "https://www.cesi.cn/rohs/page/list.jsp?catalog=/001/001-006",
+        "vp_id": 6351528
+      }
+    ],
+    "new_baseline": 0,
+    "started_at": "2026-12-24T15:19:40.579538Z",
+    "unchanged": 186
   }
 ]
